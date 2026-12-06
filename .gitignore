@@ -19,3 +19,8 @@ Thumbs.db
 .vscode/
 *.swp
 *.swo
+
+# Local analysis — do not version
+TEMP_*.md
+**/TEMP_*.md
+
