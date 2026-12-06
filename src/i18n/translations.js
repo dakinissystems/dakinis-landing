@@ -50,13 +50,42 @@ export const translations = {
       ctaHub: 'Entrar al Hub',
       ctaOne: 'Probar Dakinis One',
       trustBullets: ['Sin tarjeta en el registro', 'Planes desde Growth', 'Hecho en España'],
-      hubPreviewCaption: 'Tu escritorio Dakinis — Mi día con KPIs reales (LifeFlow, Stream…) en un solo sitio.',
+      hubPreviewCaption:
+        'Tu escritorio Dakinis — Mi día como en producción: atención, inventario y productos en un solo sitio.',
       hubPreview: {
         windowTitle: 'hub.dakinissystems.com',
         alt: 'Dakinis Hub — escritorio empresarial',
+        greeting: 'Buenos días',
+        dateLine: 'Mi día',
+        org: 'Heladería Copérnico',
         miDia: 'Mi día',
         appsTitle: 'Tus productos',
-        widgets: ['Score 72', '1 regla Stream', '1 negocio'],
+        summary: [
+          { label: 'Productos', value: '4', hint: 'Ecosistema registrado' },
+          { label: 'Incidencias', value: '1', hint: 'Revisar stock', tone: 'critical' },
+          { label: 'Actividad', value: '3', hint: 'Eventos recientes' },
+          { label: 'Agenda', value: '0', hint: 'Sin eventos hoy' },
+        ],
+        attention: {
+          eyebrow: 'Atención',
+          title: '9 productos con stock crítico',
+          detail: 'Dakinis One · inventario bajo mínimo',
+          cta: 'Ver inventario',
+        },
+        ops: [
+          {
+            title: 'Inventario',
+            value: '9',
+            status: 'Ítems bajo mínimo',
+            action: 'Abrir inventario',
+          },
+          {
+            title: 'LifeFlow',
+            value: '40',
+            status: 'Score financiero',
+            action: 'Abrir Finanzas',
+          },
+        ],
         apps: {
           one: 'Dakinis One',
           finanzas: 'Finanzas',
@@ -370,13 +399,42 @@ export const translations = {
       ctaHub: 'Open Hub',
       ctaOne: 'Try Dakinis One',
       trustBullets: ['No card required to sign up', 'Plans from Growth', 'Built in Spain'],
-      hubPreviewCaption: 'Your Dakinis desktop — My day with real KPIs (LifeFlow, Stream…) in one place.',
+      hubPreviewCaption:
+        'Your Dakinis desktop — My day as in production: attention, inventory, and products in one place.',
       hubPreview: {
         windowTitle: 'hub.dakinissystems.com',
         alt: 'Dakinis Hub — business workspace',
+        greeting: 'Good morning',
+        dateLine: 'My day',
+        org: 'Heladería Copérnico',
         miDia: 'My day',
         appsTitle: 'Your products',
-        widgets: ['Score 72', '1 Stream rule', '1 business'],
+        summary: [
+          { label: 'Products', value: '4', hint: 'Registered ecosystem' },
+          { label: 'Incidents', value: '1', hint: 'Review stock', tone: 'critical' },
+          { label: 'Activity', value: '3', hint: 'Recent events' },
+          { label: 'Agenda', value: '0', hint: 'No events today' },
+        ],
+        attention: {
+          eyebrow: 'Attention',
+          title: '9 products at critical stock',
+          detail: 'Dakinis One · inventory below minimum',
+          cta: 'View inventory',
+        },
+        ops: [
+          {
+            title: 'Inventory',
+            value: '9',
+            status: 'Items below minimum',
+            action: 'Open inventory',
+          },
+          {
+            title: 'LifeFlow',
+            value: '40',
+            status: 'Financial score',
+            action: 'Open Finances',
+          },
+        ],
         apps: {
           one: 'Dakinis One',
           finanzas: 'Finances',
