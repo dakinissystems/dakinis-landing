@@ -11,6 +11,8 @@ permissions:
 
 jobs:
   build:
+    # Dependabot cannot read @dakinissystems/* from GitHub Packages.
+    if: github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -39,4 +41,5 @@ jobs:
             echo "2) Or repo secret NODE_AUTH_TOKEN = PAT with read:packages"
             exit "${install_rc}"
           fi
+          npm audit --audit-level=high
           npm run build
