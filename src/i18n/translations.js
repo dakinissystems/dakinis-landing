@@ -57,7 +57,7 @@ export const translations = {
         alt: 'Dakinis Hub — escritorio empresarial',
         greeting: 'Buenos días',
         dateLine: 'Mi día',
-        org: 'Heladería Copérnico',
+        org: 'Tu negocio',
         miDia: 'Mi día',
         appsTitle: 'Tus productos',
         summary: [
@@ -68,20 +68,20 @@ export const translations = {
         ],
         attention: {
           eyebrow: 'Atención',
-          title: '9 productos con stock crítico',
+          title: 'Stock bajo en varios productos',
           detail: 'Dakinis One · inventario bajo mínimo',
           cta: 'Ver inventario',
         },
         ops: [
           {
             title: 'Inventario',
-            value: '9',
-            status: 'Ítems bajo mínimo',
+            value: '—',
+            status: 'Alertas de stock',
             action: 'Abrir inventario',
           },
           {
             title: 'LifeFlow',
-            value: '40',
+            value: '—',
             status: 'Score financiero',
             action: 'Abrir Finanzas',
           },
@@ -406,7 +406,7 @@ export const translations = {
         alt: 'Dakinis Hub — business workspace',
         greeting: 'Good morning',
         dateLine: 'My day',
-        org: 'Heladería Copérnico',
+        org: 'Your business',
         miDia: 'My day',
         appsTitle: 'Your products',
         summary: [
@@ -417,20 +417,20 @@ export const translations = {
         ],
         attention: {
           eyebrow: 'Attention',
-          title: '9 products at critical stock',
+          title: 'Low stock on several products',
           detail: 'Dakinis One · inventory below minimum',
           cta: 'View inventory',
         },
         ops: [
           {
             title: 'Inventory',
-            value: '9',
-            status: 'Items below minimum',
+            value: '—',
+            status: 'Stock alerts',
             action: 'Open inventory',
           },
           {
             title: 'LifeFlow',
-            value: '40',
+            value: '—',
             status: 'Financial score',
             action: 'Open Finances',
           },
