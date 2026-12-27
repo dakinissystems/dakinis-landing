@@ -34,7 +34,7 @@ jobs:
           set -euo pipefail
           # Ensure auth is present in the user npmrc that setup-node created.
           echo "//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}" >> "$NPM_CONFIG_USERCONFIG"
-          npm install || install_rc=$?
+          npm ci || install_rc=$?
           if [ "${install_rc:-0}" -ne 0 ]; then
             echo "::error::npm install failed (often 403 read_package)."
             echo "1) Package settings → shared-brand → Manage Actions access → dakinis-landing (Read)"
