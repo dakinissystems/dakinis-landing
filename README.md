@@ -15,7 +15,7 @@ React 19 · Vite · Tailwind CSS
 ## Local
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -26,7 +26,7 @@ npm run preview
 
 | Comando | Uso |
 |---------|-----|
-| `npm install` | Dependencias |
+| `npm ci` | Dependencias |
 | `npm run dev` | Desarrollo |
 | `npm run build` | Build estático `dist/` |
 | `npm run preview` | Preview del build |
