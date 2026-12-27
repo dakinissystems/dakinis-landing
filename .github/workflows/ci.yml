@@ -22,14 +22,14 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: "22.24.0"
           registry-url: https://npm.pkg.github.com
           scope: "@dakinissystems"
 
       - name: Install from GitHub Packages + build
         env:
           # Prefer explicit PAT if set; otherwise GITHUB_TOKEN (needs package Actions access).
-          NODE_AUTH_TOKEN: ${{ secrets.NODE_AUTH_TOKEN != '' && secrets.NODE_AUTH_TOKEN || github.token }}
+          NODE_AUTH_TOKEN: ${{ github.event_name == 'pull_request' && github.token || secrets.NODE_AUTH_TOKEN != '' && secrets.NODE_AUTH_TOKEN || github.token }}
         run: |
           set -euo pipefail
           # Ensure auth is present in the user npmrc that setup-node created.
